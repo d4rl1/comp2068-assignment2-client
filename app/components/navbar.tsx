@@ -6,10 +6,8 @@ export default function Navbar() {
             <h1 className="text-xl font-bold mb-2 md:mb-0">Holiday Vacation Packages</h1>
             <ul className="flex flex-col md:flex-row md:space-x-4">
                 <li><Link href="/" className="hover:text-gray-300">Home</Link></li>
-                <li><Link href="/about" className="hover:text-gray-300">About</Link></li>
                 <li><Link href="/vacation-packages" className="hover:text-gray-300">Vacation Packages</Link></li>
-                <li><Link href="/register" className="hover:text-gray-300">Register</Link></li>
-                <li><Link href="/login" className="hover:text-gray-300">Login</Link></li>
+                <li><Link href="/vacation-packages/create" className="hover:text-gray-300">Add Package</Link></li>
             </ul>
         </nav>
     )
