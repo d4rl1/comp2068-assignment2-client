@@ -1,28 +1,24 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #A6D8D4;
   --foreground: #171717;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-poppins);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-poppins), Arial, sans-serif;
+}
+
+nav {
+  background-color: #49516F;
 }
 
 main {
@@ -32,6 +28,10 @@ main {
 h1 {
   font-weight: bold;
   font-size: xx-large;
+}
+
+main h1 {
+  color: #49516F;
 }
 
 h2 {
@@ -47,7 +47,7 @@ h3 {
 }
 
 button, .button {
-  background-color: #3b82f6;
+  background-color: #496F5D;
   color: #ffffff;
   font-weight: 700;
   border-radius: 0.25rem;
@@ -59,8 +59,8 @@ button, .button {
   margin: 0.25rem;
 }
 
-button:hover {
-  background-color: #1e40af;
+button:hover, .button:hover {
+  background-color: #49516F;
   cursor: pointer;
 }
 
@@ -97,7 +97,7 @@ fieldset {
   border-radius: 0.5rem;
   overflow: hidden;
   box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
-  background-color: #ffffff;
+  background-color: #EDAFB8;
   color: #171717;
   margin: 1rem;
 }
@@ -109,15 +109,16 @@ fieldset {
 }
 
 .success {
-  color: lightgreen;
+  color: green;
   font-weight: bold;
   margin-left: 5px;
 }
 
 p a {
-  color: blue;
+  color: #6279B8;
+  text-decoration: underline;
 }
 
 p a:hover {
-  color: darkblue;
+  color: #49516F;
 }
